@@ -1,0 +1,22 @@
+# Site settings for EncrypIt. GitHub Pages builds the site with Jekyll on every push to main.
+
+title: EncrypIt
+url: https://encryptit.com.au # the custom domain already attached to this repository
+baseurl: "" # this repository is a user site (username.github.io), so the site is served from the root
+
+# Where inquiries are sent. Replace this with your real address.
+email: "hello@encryptit.com.au"
+
+# Inquiry form. Leave it empty to have the form compose an email in the visitor's
+# mail app (no third-party service), or paste a form endpoint such as
+# https://formspree.io/f/yourid to receive submissions there instead.
+form_endpoint: ""
+
+# Nothing below is part of the published website.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .sass-cache/
+  - .jekyll-cache/
