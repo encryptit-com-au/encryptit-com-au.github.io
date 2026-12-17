@@ -1,6 +1,6 @@
-# Site settings for EncrypIt. GitHub Pages builds the site with Jekyll on every push to main.
+# Site settings for Encrypt It. GitHub Pages builds the site with Jekyll on every push to main.
 
-title: EncrypIt
+title: Encrypt It
 url: https://encryptit.com.au # the custom domain already attached to this repository
 baseurl: "" # this repository is a user site (username.github.io), so the site is served from the root
 

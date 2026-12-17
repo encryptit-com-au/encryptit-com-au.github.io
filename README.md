@@ -1,6 +1,6 @@
-# EncrypIt
+# Encrypt It
 
-Landing page for [EncrypIt](https://encryptit.com.au), a cybersecurity business offering advice, auditing and implementation to businesses.
+Landing page for [Encrypt It](https://encryptit.com.au), a cybersecurity business offering advice, auditing and implementation to businesses.
 
 One page, built with [Jekyll](https://jekyllrb.com) and published with GitHub Pages. No frameworks, themes or plugins: the site is plain HTML, one stylesheet and one small script.
 
@@ -40,4 +40,4 @@ Push to `main`. GitHub Pages rebuilds the site and publishes it at https://encry
 
 ## Keeping the figures current
 
-The statistics in the “Why now” section come from the Australian Signals Directorate’s [Annual Cyber Threat Report 2025–26](https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26). A new report is released around October each year, so update the two figures and the source link when it is.
+The figures in the “Why now” section come from the Australian Signals Directorate’s [Annual Cyber Threat Report 2025–26](https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26), released around October each year, and from the OAIC’s [announcement of the Australian Clinical Labs penalty](https://www.oaic.gov.au/news/media-centre/australian-clinical-labs-ordered-to-pay-penalties-in-relation-to-medlab-pathology-data-breach-in-first-for-privacy-act) in October 2025. Update the figures and source links as newer reports and cases appear.
